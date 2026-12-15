@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>smartaaccept — Never Miss a Ride Again | Android App</title>
+  <meta name="description"
+    content="smartaaccept is a fast, reliable Android app for Rapido and Porter drivers. Automatically accept ride requests based on your preferred pickup distance and fare rules." />
+  <meta name="keywords"
+    content="smartaaccept, Android ride auto accept, Rapido auto accept APK, Porter auto accept app, driver automation Android" />
+  <meta name="theme-color" content="#05070e" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="smartaaccept — Never Miss a Ride Again" />
+  <meta property="og:description"
+    content="Automatically accept ride requests based on your preferred distance and fare rules." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Ambient Background Glows -->
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="smartaaccept Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M13 2L4 14H11L10 22L20 10H13L13 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="brand-text">smart<span>accept</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-primary btn-sm js-open-download">Download APK</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Home / Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Android Automation • v2.4 Ready</span>
+          </div>
+
+          <div class="hero-app-id">
+            <span class="app-logo-badge" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M13 2L4 14H11L10 22L20 10H13L13 2Z" fill="currentColor" />
+              </svg>
+            </span>
+            <span class="app-name-label">smartaaccept</span>
+          </div>
+
+          <h1>Never Miss a <span class="gradient-text">Ride Again.</span></h1>
+
+          <p class="hero-description">
+            Automatically accept ride requests based on your preferred distance and fare rules.
+            Built for speed, reliability, and effortless daily earnings on Android.
+          </p>
+
+          <div class="hero-cta-group">
+            <button type="button" class="btn btn-primary btn-lg js-open-download">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 3V15M12 15L7 10M12 15L17 10M4 19H20" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              Download APK
+            </button>
+          </div>
+
+          <div class="hero-trust">
+            <div class="trust-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+              <span>No Root Required</span>
+            </div>
+            <div class="trust-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+              <span>Rapido &amp; Porter Ready</span>
+            </div>
+            <div class="trust-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+              <span>One-Time Payment</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Android Phone Mockup -->
+        <div class="hero-visual reveal">
+          <div class="phone-glow" aria-hidden="true"></div>
+          <div class="android-phone" role="img" aria-label="Smart Auto Accept Android app interface mockup">
+            <div class="phone-speaker" aria-hidden="true"></div>
+            <div class="phone-screen">
+              <!-- Android Status Bar -->
+              <div class="phone-status-bar">
+                <span>12:30</span>
+                <div class="status-icons">
+                  <span>5G</span>
+                  <span class="battery-pill">94%</span>
+                </div>
+              </div>
+
+              <!-- App Header -->
+              <div class="app-screen-header">
+                <div class="app-screen-brand">
+                  <div class="mini-logo">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                      <path d="M13 2L4 14H11L10 22L20 10H13L13 2Z" fill="currentColor" />
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="mini-title">smartaaccept</div>
+                    <div class="mini-sub" id="mockupStatusText">Automation Active</div>
+                  </div>
+                </div>
+                <button type="button" class="mockup-toggle active" id="mockupToggleBtn"
+                  aria-label="Toggle automation preview">
+                  <span class="toggle-knob"></span>
+                </button>
+              </div>
+
+              <!-- Active Rules Panel -->
+              <div class="mockup-card">
+                <div class="mockup-card-label">ACTIVE FILTER RULES</div>
+                <div class="rule-row">
+                  <span>Max Pickup Distance</span>
+                  <strong class="mono">≤ 2.5 km</strong>
+                </div>
+                <div class="rule-row">
+                  <span>Minimum Ride Fare</span>
+                  <strong class="mono">₹120+</strong>
+                </div>
+                <div class="rule-row">
+                  <span>Target Apps</span>
+                  <div class="mini-chips">
+                    <span class="chip">Rapido</span>
+                    <span class="chip">Porter</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Live Matched Ride Card -->
+              <div class="mockup-ride-card" id="mockupRideCard">
+                <div class="ride-top">
+                  <span class="ride-badge" id="mockupRideBadge">AUTO-ACCEPTED • 0.2s</span>
+                  <span class="ride-app">Rapido Captain</span>
+                </div>
+                <div class="ride-metrics">
+                  <div>
+                    <div class="metric-label">Est. Fare</div>
+                    <div class="metric-val mono">₹185</div>
+                  </div>
+                  <div>
+                    <div class="metric-label">Pickup</div>
+                    <div class="metric-val mono">1.4 km</div>
+                  </div>
+                  <div>
+                    <div class="metric-label">Drop</div>
+                    <div class="metric-val mono">6.8 km</div>
+                  </div>
+                </div>
+                <div class="ride-footer-bar">
+                  <span>Rule Match: Fare &amp; Distance OK</span>
+                  <span class="check-ok">✓</span>
+                </div>
+              </div>
+
+              <!-- Bottom Action -->
+              <div class="mockup-bottom-bar">
+                <span class="stat-pill">Today: <strong class="mono">14 Accepted</strong></span>
+                <span class="stat-pill">Saved: <strong class="mono">100%</strong></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Features Section -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Core Capabilities</span>
+          <h2>Engineered for Speed &amp; <span class="gradient-text">Full Control</span></h2>
+          <p>Every feature is built to help drivers capture high-value trips instantly without manual tapping or
+            constant screen watching.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M13 2L4 14H11L10 22L20 10H13L13 2Z" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>Automatic Ride Acceptance</h3>
+            <p>Detects incoming ride requests in real time and accepts matching trips in milliseconds before they
+              expire.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M12 21C16 17 19 13.4183 19 9.5C19 5.35786 15.866 2 12 2C8.13401 2 5 5.35786 5 9.5C5 13.4183 8 17 12 21Z"
+                  stroke="currentColor" stroke-width="2" />
+                <circle cx="12" cy="9.5" r="2.5" stroke="currentColor" stroke-width="2" />
+              </svg>
+            </div>
+            <h3>Custom Pickup Distance Rules</h3>
+            <p>Set your exact maximum pickup radius in kilometers so you never waste fuel on distant pickups.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M12 2V22M17 5H9.5C7.567 5 6 6.567 6 8.5C6 10.433 7.567 12 9.5 12H14.5C16.433 12 18 13.567 18 15.5C18 17.433 16.433 19 14.5 19H6"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>Minimum Fare Settings</h3>
+            <p>Filter out low-paying requests automatically by defining your minimum acceptable fare threshold.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="3" width="8" height="8" rx="2" stroke="currentColor" stroke-width="2" />
+                <rect x="13" y="3" width="8" height="8" rx="2" stroke="currentColor" stroke-width="2" />
+                <rect x="3" y="13" width="8" height="8" rx="2" stroke="currentColor" stroke-width="2" />
+                <rect x="13" y="13" width="8" height="8" rx="2" stroke="currentColor" stroke-width="2" />
+              </svg>
+            </div>
+            <h3>Multiple Ride Applications</h3>
+            <p>Run smart rules across Rapido and Porter seamlessly from a single unified control dashboard.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" />
+                <path d="M10 8.5L16 12L10 15.5V8.5Z" fill="currentColor" />
+              </svg>
+            </div>
+            <h3>Start / Stop Automation</h3>
+            <p>Pause or resume auto-acceptance anytime with a single tap or floating quick-control overlay.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M4 7H20M4 12H14M4 17H10" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                <circle cx="17" cy="15" r="3" stroke="currentColor" stroke-width="2" />
+              </svg>
+            </div>
+            <h3>Simple Rule Management</h3>
+            <p>Clean, driver-friendly interface lets you adjust distance and fare rules in seconds between rides.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. How It Works Section -->
+    <section class="section section-alt" id="how-it-works">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Quick Setup</span>
+          <h2>Up and Running in <span class="gradient-text">5 Simple Steps</span></h2>
+          <p>No complicated configuration or technical skills needed. Install once and start automating in under two
+            minutes.</p>
+        </div>
+
+        <div class="steps-timeline">
+          <div class="step-card reveal">
+            <div class="step-number">01</div>
+            <h3>Download &amp; Install</h3>
+            <p>Download the official Smart Auto Accept APK and install it on your Android smartphone.</p>
+          </div>
+
+          <div class="step-card reveal">
+            <div class="step-number">02</div>
+            <h3>Enable Permissions</h3>
+            <p>Grant the required Android Accessibility and Display Over Other Apps permissions when prompted.</p>
+          </div>
+
+          <div class="step-card reveal">
+            <div class="step-number">03</div>
+            <h3>Select Ride Apps</h3>
+            <p>Choose the supported ride applications you drive with, such as Rapido and Porter.</p>
+          </div>
+
+          <div class="step-card reveal">
+            <div class="step-number">04</div>
+            <h3>Set Distance &amp; Fare</h3>
+            <p>Enter your preferred maximum pickup distance and minimum fare conditions.</p>
+          </div>
+
+          <div class="step-card reveal">
+            <div class="step-number">05</div>
+            <h3>Start smartaaccept</h3>
+            <p>Tap Start to activate automation and let smartaaccept handle matching rides for you.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Contact Us Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div class="contact-info">
+            <span class="section-eyebrow">Customer Assistance</span>
+            <h2>Need Help? <span class="gradient-text">We're Here for You.</span></h2>
+            <p>Whether you need help installing the APK, configuring permissions, or activating your license, our
+              support team is ready to assist you.</p>
+            <div class="support-hours">
+              <span>Support Hours: Daily, 9:00 AM – 9:00 PM IST</span>
+              <span>Average Response Time: Under 15 minutes on WhatsApp</span>
+            </div>
+          </div>
+
+          <div class="contact-actions">
+            <a href="https://t.me/smartautoaccept" class="btn btn-telegram btn-lg js-telegram-link" target="_blank"
+              rel="noopener noreferrer">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M21 4L2.5 11.5L9.5 14L17.5 8L11.5 14.5L16.5 19.5L21 4Z" stroke="currentColor" stroke-width="2"
+                  stroke-linejoin="round" />
+              </svg>
+              Telegram: t.me/smartautoaccept
+            </a>
+
+
+
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <span class="brand-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M13 2L4 14H11L10 22L20 10H13L13 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </span>
+          <span class="brand-text">smart<span>aaccept</span></span>
+        </a>
+        <p>Smart ride-acceptance automation for Android drivers. Fast, reliable, and simple to use.</p>
+      </div>
+
+      <div class="footer-links">
+        <button type="button" class="footer-link-btn" data-legal="about">About Us</button>
+        <button type="button" class="footer-link-btn" data-legal="privacy">Privacy Policy</button>
+        <button type="button" class="footer-link-btn" data-legal="terms">Terms and Conditions</button>
+        <a href="#contact" class="footer-link-btn">Contact Us</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear">2026</span> smartaaccept. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Download APK Modal -->
+  <div class="modal-backdrop" id="downloadModal" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="downloadModalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      <div class="modal-icon">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+          <path d="M12 3V15M12 15L7 10M12 15L17 10M4 19H20" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </div>
+      <h3 id="downloadModalTitle">Download smartaaccept APK</h3>
+      <p class="modal-sub">Version 2.4 • Android 9.0+ • Size: 8.4 MB</p>
+
+      <div class="modal-steps">
+        <p><strong>Quick Install Guide:</strong></p>
+        <ol>
+          <li>Click the download button below to save <code>smartaaccept-v2.4.apk</code>.</li>
+          <li>Open the file and allow <em>Install from unknown sources</em> if asked.</li>
+          <li>Enable Accessibility permission inside the app to get started.</li>
+        </ol>
+      </div>
+
+      <div class="modal-actions">
+        <a href="#" class="btn btn-primary btn-block js-apk-download-link" download>Start APK Download</a>
+        <button type="button" class="btn btn-ghost btn-block" data-close-modal>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Legal / About Modal -->
+  <div class="modal-backdrop" id="legalModal" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="legalModalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      <h3 id="legalModalTitle">Information</h3>
+      <div id="legalModalBody" class="legal-body"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-secondary btn-block" data-close-modal>Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
